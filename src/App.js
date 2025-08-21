@@ -1,23 +1,23 @@
-import logo from './logo.svg';
 import './App.css';
+import FoodOrderingSystem from './CaseStudy1/FoodOrderingSystem';
+import ELearningPlatform from './CaseStudy2/ELearningPlatform';
+import MovieTicketBooking from './CaseStudy3/MovieTicketBooking';
+import FitnessTracker from './CaseStudy4/FitnessTracker';
+import HotelroomReservation from './CaseStudy5/HotelroomReservation';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      {/* 
+      <FoodOrderingSystem/> 
+
+      <ELearningPlatform/> 
+
+      <MovieTicketBooking/> 
+
+      <FitnessTracker/> */}
+
+      <HotelroomReservation/>
     </div>
   );
 }
